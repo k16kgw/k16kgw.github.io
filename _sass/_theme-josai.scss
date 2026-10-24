@@ -39,6 +39,22 @@ body {
   text-shadow: none;
 }
 
+#project_title a,
+.lab-home-link a {
+  color: inherit;
+}
+
+.lab-home-link {
+  color: #ffffff;
+  margin: 0 0 15px;
+}
+
+#project_title a:focus-visible,
+.lab-home-link a:focus-visible {
+  outline: 2px solid var(--josai-yellow);
+  outline-offset: 4px;
+}
+
 #project_tagline {
   color: #eef6ff;
   text-shadow: none;
