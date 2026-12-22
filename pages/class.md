@@ -12,55 +12,6 @@ permalink: /class/
 
 - インターンシップI（通年）
 
-### 春学期
-
-<table class="t-first-2 timetable">
-  <thead>
-    <tr>
-      <th>時限</th>
-      <th>月</th>
-      <th>火</th>
-      <th>水</th>
-      <th>木</th>
-      <th>金</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>フレッシュマンセミナーI</td>
-      <td></td>
-      <td></td>
-      <td>オフィス<br>アワー</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>ゲーム理論</td>
-      <td>応用プログラミングI</td>
-      <td></td>
-      <td>数学<br>セミナー</td>
-      <td>会議<br>（不定期）</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>ゲーム理論</td>
-      <td>応用プログラミングI</td>
-      <td></td>
-      <td>数学<br>セミナー</td>
-      <td>会議<br>（不定期）</td>
-    </tr>
-  </tbody>
-</table>
-
 ### 秋学期
 
 <table class="t-first-2 timetable">
@@ -103,6 +54,55 @@ permalink: /class/
       <td>4</td>
       <td>数理科学<br>特論I</td>
       <td>応用プログラミングII</td>
+      <td></td>
+      <td>数学<br>セミナー</td>
+      <td>会議<br>（不定期）</td>
+    </tr>
+  </tbody>
+</table>
+
+### 春学期
+
+<table class="t-first-2 timetable">
+  <thead>
+    <tr>
+      <th>時限</th>
+      <th>月</th>
+      <th>火</th>
+      <th>水</th>
+      <th>木</th>
+      <th>金</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>フレッシュマンセミナーI</td>
+      <td></td>
+      <td></td>
+      <td>オフィス<br>アワー</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>ゲーム理論</td>
+      <td>応用プログラミングI</td>
+      <td></td>
+      <td>数学<br>セミナー</td>
+      <td>会議<br>（不定期）</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>ゲーム理論</td>
+      <td>応用プログラミングI</td>
       <td></td>
       <td>数学<br>セミナー</td>
       <td>会議<br>（不定期）</td>
